@@ -7,7 +7,7 @@ Using **MySQL** and **Power BI**, I connected customer profiles (`cust_detail`) 
 
 ## How the Data Is Structured
 - **`cust_detail`**: Who the cardholder is age group, gender, education, occupation, income tier, dependents, state, and Customer Satisfaction Score (`CSS`).
-- **`cc_detail`**: What happens on the card each week — card category (`Blue`, `Silver`, `Gold`, `Platinum`), payment mode (`Swipe`, `Chip`, `Online`), spend, interest earned, annual fees, 30-day activation flag (`Activation_30_Days`), and delinquency flag (`Delinquent_Acc`).
+- **`cc_detail`**: What happens on the card each week  card category (`Blue`, `Silver`, `Gold`, `Platinum`), payment mode (`Swipe`, `Chip`, `Online`), spend, interest earned, annual fees, 30-day activation flag (`Activation_30_Days`), and delinquency flag (`Delinquent_Acc`).
 - **Weekly Updates**: Structured incremental append tables (`cust_add` and `cc_add`) to handle new weekly data drops without rebuilding the model.
 
 
@@ -22,7 +22,7 @@ Using **MySQL** and **Power BI**, I connected customer profiles (`cust_detail`) 
 - The portfolio is heavily volume-driven rather than luxury-driven, making Blue-to-Silver upgrade offers a clear opportunity.
 
 ### 3. Sharp Year-End Whiplash in Weekly Revenue
-- Tracking Week-over-Week (`WeekoverWeek_Revenue`) revealed a **-12.8%** drop in Week 52 ($1.07M down to $933K), followed immediately by a **+28.8%** jump in Week 53 ($1.20M)—showing late-year settlement/spending swings that quarterly averages completely hide.
+- Tracking Week-over-Week (`WeekoverWeek_Revenue`) revealed a **-12.8%** drop in Week 52 ($1.07M down to $933K), followed immediately by a **+28.8%** jump in Week 53 ($1.20M) showing late year settlement/spending swings that quarterly averages completely hide.
 
 ### 4. Payment Mode Changes Who the Customer Is
 - Overall, **Swipe** leads volume (**72K** transactions vs. **22K** Chip and **8K** Online), and **Female** clients make up **58.17%** of the base.
