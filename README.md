@@ -42,5 +42,5 @@ Using **MySQL** and **Power BI**, I connected customer profiles (`cust_detail`) 
 
 ## Repo Structure
 - `/sql` — MySQL table setup, join logic, and incremental load checks (`cc_add`, `cust_add`)
-- `/dashboard` — Power BI `https://github.com/WaliyaSiddiqui/credit-card-portfolio-analytics/blob/main/credit-card-portfolio-analytics/credit-card-portfolio-analytics%20dashboard.pdf.pbix` file
+- `/dashboard` — Power BI '.pbix` file
 - `/images` — High-resolution exports of all three report pages
