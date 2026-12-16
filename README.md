@@ -1,4 +1,4 @@
-# Credit Card Revenue, Risk & Customer Analysis (MySQL + Power BI)
+# Credit Card Revenue, Risk & Customer Analysis
 
 I built this project to look past surface-level credit card revenue and see what is actually driving growth and where the portfolio is leaking money. 
 
@@ -14,7 +14,7 @@ Using **MySQL** and **Power BI**, I connected customer profiles (`cust_detail`) 
 ## What I Actually Found in the Numbers
 
 ### 1. Almost Half of Issued Cards Sit Unused (`42.54%`)
-- **57.46%** of cards are activated within 30 days (`1`), while **42.54%** never get activated (`0`). 
+- **57.46%** of cards are activated within 30 days (`1`), while **42.54%** were not activated within the first 30 days (`0`). 
 - Instead of spending more money acquiring new users, converting even a small slice of those unactivated accounts is immediate upside.
 
 ### 2. Blue Card Carries the Entire Portfolio (`~83.5%` of Revenue)
@@ -28,7 +28,7 @@ Using **MySQL** and **Power BI**, I connected customer profiles (`cust_detail`) 
 - Overall, **Swipe** leads volume (**72K** transactions vs. **22K** Chip and **8K** Online), and **Female** clients make up **58.17%** of the base.
 - Filtering the Customer view down to **Chip** transactions shifts the profile: revenue sits at **$17M** ($2M interest), gender flips slightly to **50.75% Male / 49.25% Female**, and spending clusters around **Married** cardholders, **40–50** age groups, **Graduates**, and households with **2–3 dependents**.
 
-### 5. Controlled Delinquency (`6.06%`), Average Satisfaction (`3.12`)
+### 5. Overall Delinquency (`6.06%`), Average Satisfaction (`3.12`)
 - Overall account delinquency is **6.06%** (`93.94%` on time). **Self-employed** accounts make up the largest share of the base (**25.53%**) and carry **1.66%** of total delinquency, while **Businessmen** generate the highest revenue (**$18M** overall / **$7.55M** on Chip) with relatively low delinquency (**0.99%**).
 - Average **CSS** sits at **3.12 / 5**, pointing to room for better onboarding and support.
 
