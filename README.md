@@ -1,12 +1,12 @@
 # Credit Card Revenue, Risk & Customer Analysis (MySQL + Power BI)
 
-I built this project to look past surface-level credit card revenue and see what is actually driving growth—and where the portfolio is leaking money. 
+I built this project to look past surface-level credit card revenue and see what is actually driving growth and where the portfolio is leaking money. 
 
 Using **MySQL** and **Power BI**, I connected customer profiles (`cust_detail`) with weekly transaction logs (`cc_detail`) on `Client_Num` and split the reporting into three distinct views: weekly risk/momentum, transaction drivers, and customer demographics.
 
 
 ## How the Data Is Structured
-- **`cust_detail`**: Who the cardholder is — age group, gender, education, occupation, income tier, dependents, state, and Customer Satisfaction Score (`CSS`).
+- **`cust_detail`**: Who the cardholder is age group, gender, education, occupation, income tier, dependents, state, and Customer Satisfaction Score (`CSS`).
 - **`cc_detail`**: What happens on the card each week — card category (`Blue`, `Silver`, `Gold`, `Platinum`), payment mode (`Swipe`, `Chip`, `Online`), spend, interest earned, annual fees, 30-day activation flag (`Activation_30_Days`), and delinquency flag (`Delinquent_Acc`).
 - **Weekly Updates**: Structured incremental append tables (`cust_add` and `cc_add`) to handle new weekly data drops without rebuilding the model.
 
